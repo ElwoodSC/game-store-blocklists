@@ -1,0 +1,20 @@
+# Steam Store / Kauf-Funktionen blockieren, Spiele & Updates bleiben funktionsfähig
+
+store.steampowered.com
+checkout.steampowered.com
+steamcommunity.com
+steamstore-a.akamaihd.net
+steamstore.akamaized.net
+steamcdn-a.akamaihd.net
+steamcdn.akamaihd.net
+api.steampowered.com
+
+# EA Store / In-Game Purchases
+
+commerce.ea.com
+payments.ea.com
+eaassets-a.akamaihd.net
+eaassets-b.akamaihd.net
+eaassets-c.akamaihd.net
+eaassets-d.akamaihd.net
+origin-a.akamaihd.net
